@@ -6,10 +6,10 @@
 :is(#write,.typora-export) svg .node.yellow{--fill:var(--yellow);--ink:var(--yellow-ink);--edge:color-mix(in srgb,var(--ink) 15%,var(--fill))}
 :is(#write,.typora-export) svg .node.purple{--fill:var(--purple);--ink:var(--purple-ink);--edge:color-mix(in srgb,var(--ink) 15%,var(--fill))}
 :is(#write,.typora-export) svg .node.red{--fill:var(--red);--ink:var(--red-ink);--edge:color-mix(in srgb,var(--ink) 15%,var(--fill))}
-:is(#write,.typora-export) svg .node:is(.default,.blue,.green,.yellow,.purple,.red)>:is(rect,polygon,path,circle,ellipse){
+:is(#write,.typora-export) svg .node:is([class="node default default flowchart-label"],[class="node default flowchart-label"],[class="node default"],.blue,.green,.yellow,.purple,.red)>:is(rect,polygon,path,circle,ellipse){
  fill:var(--fill)!important;stroke:var(--edge)!important;stroke-width:1px!important}
 :is(#write,.typora-export) svg .node>rect{rx:12px;ry:12px}
-:is(#write,.typora-export) svg .node:is(.default,.blue,.green,.yellow,.purple,.red) :is(.label,.nodeLabel,span,p,text,tspan){color:var(--ink)!important;fill:var(--ink)!important;font-weight:600}
+:is(#write,.typora-export) svg .node:is([class="node default default flowchart-label"],[class="node default flowchart-label"],[class="node default"],.blue,.green,.yellow,.purple,.red) :is(.label,.nodeLabel,span,p,text,tspan){color:var(--ink)!important;fill:var(--ink)!important;font-weight:600}
 :is(#write,.typora-export) svg :is(.nodeLabel,.edgeLabel,.cluster-label,.node text){font-family:var(--sans)!important}
 #write svg :is(.edgeLabel,.nodeLabel,.cluster-label) p{margin:0;line-height:1.35}
 :is(#write,.typora-export) svg :is(.flowchart-link,.edgePath path.path){stroke:var(--wire)!important;stroke-width:1.1px!important;stroke-linejoin:round;stroke-linecap:round}
