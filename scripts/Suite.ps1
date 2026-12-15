@@ -1,7 +1,7 @@
-﻿# Shared entry point for install, verification and removal. All target filenames
+# Shared entry point for install, verification and removal. All target filenames
 # are declared here, never taken from an old receipt or enumerated in user data.
 $root = Split-Path $PSScriptRoot
-$version = '1.2.0'
+$version = '1.4.0'
 $app = $null
 $saved = $null
 if ($operation -ne 'Verify') { $RequireRunning = $false }

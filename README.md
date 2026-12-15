@@ -1,10 +1,16 @@
-﻿# Typora Codex Theme Suite
+# Typora Codex Theme Suite
 
-**v1.2.0 — AI Agent Installation Support**
+**v1.4.0 — Advanced Mermaid Layout Engine**
 
 浅色与深色 Typora 主题、Windows Markdown 快捷粘贴工具和本地 Mermaid 全屏查看器。适合保存包含公式、表格、代码和流程图的回答。独立社区项目，与 OpenAI 和 Typora 无隶属关系。
 
 [下载 Windows 完整包](https://github.com/xhm0013/Typora-Codex-Theme-Suite/releases/latest/download/Typora-Codex-Theme-Suite-Windows.zip) · [发布说明与校验值](https://github.com/xhm0013/Typora-Codex-Theme-Suite/releases/latest) · [AI 安装指南](AGENTS.md) · [使用说明](codex-tools/使用说明.md) · [查看器](viewer/Viewer.md)
+
+## v1.4.0 流程图布局
+
+Codex Light 和 Dark 配合查看器，在本机对已有和新粘贴的 Mermaid 流程图自动排版。复杂纵向分支图会比较多种布局，优先减少交叉、重叠和折角。大型分组图先优化组间排序，再规划连线。所有计算均在本机完成。无需给 Markdown 增加配置。双击大图并选择「1:1」，拖动查看局部。详细范围和回退条件见 [流程图连线](viewer/Viewer.md#流程图连线)。
+
+升级时请同时更新主题和查看器。开发者可用 Node.js 18+ 执行 `node tests/Routing.js`，安装和使用无需 Node.js。
 
 ## 让 Codex 安装
 

@@ -27,3 +27,28 @@
 #write .md-fences[lang="mermaid"] :is(.md-diagram-panel,.md-diagram-panel-preview,.mermaid-svg),#write .md-diagram-panel-preview:has(svg .node){background:transparent!important}
 #write .md-fences[lang="mermaid"]{overflow:visible}
 #write .md-diagram-panel-preview svg:has(.node){display:block;margin-inline:auto}
+/* The viewer enhances flowcharts without rewriting Markdown. */
+:root{--codex-flow:1}
+#write svg path.flowchart-link{stroke:#969a9e!important;stroke-width:.92px!important}
+#write svg marker path[data-codex-arrow]{fill:none!important;stroke:#808589!important;stroke-width:1.18px!important;stroke-linejoin:round;stroke-linecap:round;transform:none!important}
+#write svg .node foreignObject{overflow:visible}
+#write svg[data-codex-ranks] .node>rect{rx:13px;ry:13px}
+#write svg[data-codex-ranks] .node foreignObject>div{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ width:100%!important;height:100%!important;max-width:none!important;line-height:1.35!important;white-space:nowrap!important}
+#write svg[data-codex-ranks] .node .nodeLabel{font:600 12px "Segoe UI","Microsoft YaHei",sans-serif!important}
+#write svg[data-codex-ranks] .node[class*="default default"]>rect{stroke:var(--rule)!important}
+#write svg:not([data-codex-ranks]) .node .nodeLabel{font-weight:500!important}
+/* Keep edge captions legible at fit-to-page scale and in exported SVG. */
+#write svg[data-codex-ranks="stacked"] .cluster rect{stroke:color-mix(in srgb,var(--rule) 64%,transparent)!important;rx:3px;ry:3px}
+#write svg[data-codex-ranks="stacked"] .cluster-label span{font-size:13px!important;font-weight:500!important}
+#write svg[data-codex-ranks] .codex-pill rect.codex-caption{fill:color-mix(in srgb,var(--blue) 35%,var(--bg-color))!important;stroke:var(--rule)!important;stroke-width:1px!important;rx:12px;ry:12px}
+#write svg[data-codex-ranks] .codex-pill foreignObject>div{
+ display:flex!important;align-items:center;justify-content:center;width:100%!important;height:100%!important}
+#write svg[data-codex-ranks] .codex-pill :is(span,div,p){font-size:12px!important;font-weight:600!important;background:transparent!important;white-space:nowrap!important}
+/* A decision retains its original Mermaid syntax and a distinct outline. */
+#write svg[data-codex-ranks] .node>rect[data-codex-condition]{
+ fill:color-mix(in srgb,var(--blue) 44%,var(--bg-color))!important;
+ stroke:var(--blue-edge)!important;stroke-dasharray:2 2!important;stroke-width:1px!important}
+#write svg[data-codex-ranks="channels"] .node .nodeLabel{line-height:1.18!important}
+#write svg[data-codex-ranks="channels"] .node .nodeLabel{white-space:normal!important;overflow-wrap:anywhere;max-width:calc(100% - 38px);text-align:center}
