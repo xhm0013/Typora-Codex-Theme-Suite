@@ -1,0 +1,7 @@
+@media print{
+ :root{--bg-color:white!important;--text-color:#181818!important;--panel:#f5f6f8!important;--muted:#555!important;--rule:#ddd!important;--primary-color:#155da4!important;--blue:#e5f2ff!important;--blue-ink:#155da4!important;--blue-edge:#cfe5fa!important;--green:#ddf4e4!important;--green-ink:#216e39!important;--yellow:#fff1c2!important;--yellow-ink:#865d00!important;--purple:#f0e5ff!important;--purple-ink:#6938a5!important;--red:#ffe5e5!important;--red-ink:#b42318!important;--keyword:#6938a5!important;--string:#216e39!important;--number:#983c1a!important}
+ #write{padding:0!important;font-size:11pt;max-width:none!important;-webkit-print-color-adjust:exact}
+ #write :is(h1,h2,h3){break-after:avoid}
+ #write :is(tr,.md-math-block,.md-diagram-panel-preview){break-inside:avoid}
+ #write .md-diagram-panel-preview svg,#write svg.mermaid-svg{max-width:100%!important;max-height:88vh!important;height:auto!important}
+}

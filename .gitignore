@@ -1,0 +1,6 @@
+/build/
+*.exe
+*.lnk
+*.pdb
+Thumbs.db
+.DS_Store

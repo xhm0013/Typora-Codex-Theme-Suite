@@ -1,0 +1,29 @@
+/* Keep semantic shapes, user-defined classes and dash patterns. */
+:is(#write,.typora-export) :is(.mermaid-svg,[lang=mermaid],.md-diagram-panel-preview) svg{background:transparent!important}
+:is(#write,.typora-export) :is(svg.mermaid-svg,.mermaid-svg svg,.md-diagram-panel-preview svg:has(.node)){height:auto!important;width:100%;margin:auto}
+:is(#write,.typora-export) svg .node{--fill:var(--blue);--ink:var(--blue-ink);--edge:var(--blue-edge)}
+:is(#write,.typora-export) svg .node.green{--fill:var(--green);--ink:var(--green-ink);--edge:color-mix(in srgb,var(--ink) 15%,var(--fill))}
+:is(#write,.typora-export) svg .node.yellow{--fill:var(--yellow);--ink:var(--yellow-ink);--edge:color-mix(in srgb,var(--ink) 15%,var(--fill))}
+:is(#write,.typora-export) svg .node.purple{--fill:var(--purple);--ink:var(--purple-ink);--edge:color-mix(in srgb,var(--ink) 15%,var(--fill))}
+:is(#write,.typora-export) svg .node.red{--fill:var(--red);--ink:var(--red-ink);--edge:color-mix(in srgb,var(--ink) 15%,var(--fill))}
+:is(#write,.typora-export) svg .node:is(.default,.blue,.green,.yellow,.purple,.red)>:is(rect,polygon,path,circle,ellipse){
+ fill:var(--fill)!important;stroke:var(--edge)!important;stroke-width:1px!important}
+:is(#write,.typora-export) svg .node>rect{rx:12px;ry:12px}
+:is(#write,.typora-export) svg .node:is(.default,.blue,.green,.yellow,.purple,.red) :is(.label,.nodeLabel,span,p,text,tspan){color:var(--ink)!important;fill:var(--ink)!important;font-weight:600}
+:is(#write,.typora-export) svg :is(.nodeLabel,.edgeLabel,.cluster-label,.node text){font-family:var(--sans)!important}
+#write svg :is(.edgeLabel,.nodeLabel,.cluster-label) p{margin:0;line-height:1.35}
+:is(#write,.typora-export) svg :is(.flowchart-link,.edgePath path.path){stroke:var(--wire)!important;stroke-width:1.1px!important;stroke-linejoin:round;stroke-linecap:round}
+:is(#write,.typora-export) svg marker path{fill:var(--wire)!important;stroke:var(--wire)!important}
+:is(#write,.typora-export) svg .cluster rect{fill:transparent!important;stroke:var(--rule)!important;stroke-width:1px!important;rx:8px;ry:8px}
+:is(#write,.typora-export) svg :is(.cluster-label,.cluster-label span,.cluster-label text){color:var(--text-color)!important;fill:var(--text-color)!important;font-weight:600}
+:is(#write,.typora-export) svg .edgeLabel :is(span,p,div){background:var(--panel)!important;color:var(--blue-ink)!important;border-radius:12px;font-weight:500}
+:is(#write,.typora-export) svg .edgeLabel rect{fill:var(--panel)!important;opacity:1!important;rx:10px}
+
+/* Use the page as the canvas. Preserve the editor panel while editing. */
+#write .md-fences[lang="mermaid"]:not(.md-focus),#write .md-fences:has(.mermaid-svg):not(.md-focus){background:transparent;border-color:transparent;padding:0}
+#write .md-diagram-panel-preview svg marker path,#write svg.mermaid-svg marker path{transform-box:fill-box;transform-origin:center;transform:scale(.64)}
+#write .md-fences[lang="mermaid"] .md-diagram-panel-preview{overflow-x:auto}
+
+#write .md-fences[lang="mermaid"] :is(.md-diagram-panel,.md-diagram-panel-preview,.mermaid-svg),#write .md-diagram-panel-preview:has(svg .node){background:transparent!important}
+#write .md-fences[lang="mermaid"]{overflow:visible}
+#write .md-diagram-panel-preview svg:has(.node){display:block;margin-inline:auto}

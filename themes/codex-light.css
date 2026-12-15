@@ -1,0 +1,28 @@
+@import "codex/base.css";
+:root {
+  --mermaid-theme: neutral;
+  --mermaid-flowchart-curve: step;
+  --bg-color: #fff;
+  --text-color: #242527;
+  --muted: #666b72;
+  --side-bar-bg-color: #f8f9fa;
+  --panel: #f5f6f8;
+  --rule: #e1e4e8;
+  --primary-color: #136ac2;
+  --select-text-bg-color: #cce5ff;
+  --keyword: #8040b1;
+  --string: #167050;
+  --number: #ad441a;
+  --blue: #e5f2ff;
+  --blue-ink: #155da4;
+  --blue-edge: #cfe5fa;
+  --green: #ddf4e4;
+  --green-ink: #216e39;
+  --yellow: #fff1c2;
+  --yellow-ink: #865d00;
+  --purple: #f0e5ff;
+  --purple-ink: #6938a5;
+  --red: #ffe5e5;
+  --red-ink: #b42318;
+  --wire: #a3abb5;
+}

@@ -1,0 +1,54 @@
+@import "mermaid.css";
+@import "print.css";
+:root{
+ --control-text-color:var(--muted);--control-text-hover-color:var(--text-color);
+ --item-hover-bg-color:var(--panel);--item-hover-text-color:var(--text-color);
+ --active-file-bg-color:var(--blue);--active-file-text-color:var(--blue-ink);
+ --active-file-border-color:var(--primary-color);--rawblock-edit-panel-bd:var(--panel);
+ --window-border:1px solid var(--rule);--search-select-bg-color:var(--yellow);
+ --mono:"Cascadia Mono",Consolas,"Sarasa Mono SC","Microsoft YaHei",monospace;
+ --sans:Inter,"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+}
+html{font-size:16px}
+body,html{background:var(--bg-color);color:var(--text-color);font-family:var(--sans)}
+#write{max-width:976px;padding:42px clamp(20px,4vw,50px) 28vh;margin:auto;line-height:1.78;overflow-wrap:anywhere}
+#write p{margin:.76em 0}
+#write :is(h1,h2,h3,h4,h5,h6){line-height:1.42;margin:1.45em 0 .55em;font-weight:700;letter-spacing:-.015em;border:none}
+#write h1{font-size:1.8em}#write h2{font-size:1.4em}#write h3{font-size:1.18em}
+#write :is(h4,h5,h6){font-size:1em}#write h6{color:var(--muted)}
+#write>:first-child{margin-top:0}
+#write :is(ol,ul){padding-left:1.65em;margin:.55em 0}
+#write li{margin:.24em 0}#write li>p{margin:.24em 0}
+#write .task-list-item{padding-left:.25em}
+a{color:var(--primary-color);text-decoration:none}a:hover{text-decoration:underline}
+hr{border:0;border-top:1px solid var(--rule);margin:1.8em 0}
+blockquote{margin:1em 0;border-left:3px solid var(--wire);padding:.05em 1em;color:var(--muted)}
+#write table{width:100%;border-collapse:collapse;font-size:.94em;margin:1.1em 0}
+#write :is(th,td){padding:.62em .85em;border:0;border-bottom:1px solid var(--rule);vertical-align:top}
+#write th{font-weight:650;border-bottom-color:var(--wire)}
+#write tbody tr:hover{background:var(--panel)}
+#write :is(td,th) p{margin:0}
+code,pre,.CodeMirror,#typora-source{font-family:var(--mono)}
+#write :is(p,li,td,th,h1,h2,h3,h4,blockquote)>code, #write code.md-inline-code{font-size:.9em;background:var(--panel);border-radius:5px;padding:.14em .35em}
+#write .md-fences{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:1.1em 0;font-size:.9em;line-height:1.6;overflow:auto}
+#write .md-fences[lang="text"]{font-family:"Sarasa Mono SC",NSimSun,SimSun,monospace;line-height:1.25}
+#write .md-fences[lang="text"] .CodeMirror{font-family:inherit}
+.CodeMirror,.cm-s-inner,.cm-s-typora-default{background:transparent;color:var(--text-color)}
+.CodeMirror-cursor{border-left-color:var(--text-color)!important}
+.CodeMirror-gutters,.md-rawblock-control,.md-fences-adv-panel{background:var(--panel);color:var(--muted)}
+.CodeMirror .cm-comment,.md-meta,.md-content .md-html-inline,.md-meta.md-before,.md-meta.md-after{color:var(--muted)}
+.CodeMirror :is(.cm-keyword,.cm-atom,.cm-tag,.cm-operator){color:var(--keyword)}
+.CodeMirror :is(.cm-string,.cm-string-2,.cm-attribute){color:var(--string)}
+.CodeMirror :is(.cm-number,.cm-builtin){color:var(--number)}
+.CodeMirror :is(.cm-def,.cm-type,.cm-variable-2,.cm-header,.cm-link){color:var(--primary-color)}
+#write .md-math-block{margin:1.25em 0;text-align:center}
+#write .md-math-block .md-rawblock-container{overflow-x:auto;padding:.35em 0}
+#write mjx-container[display="true"]{margin:.65em 0!important}
+#write .md-inline-math{padding:0 .08em}
+#write img{max-width:100%;border-radius:6px}
+#write .md-diagram-panel-preview{overflow:auto;text-align:center;padding:12px 0}
+@media screen and (min-width:1050px){
+ #write>.md-diagram-panel:has(.mermaid-svg),#write>.md-fences[lang="mermaid"]:not(.md-focus){margin-inline:calc(-1 * min(4vw,50px))}
+}
+#write .md-fences[lang="text"]{font-family:"Sarasa Mono SC",Consolas,NSimSun,monospace;font-size:14px;line-height:1.38}
+#write .md-fences[lang="text"] .CodeMirror-line{white-space:pre!important;overflow-wrap:normal!important;word-break:normal!important}
